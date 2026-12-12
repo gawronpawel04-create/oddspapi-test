@@ -2,55 +2,55 @@
   {
     "source": "oddspapi_v4_github_actions",
     "bookmaker": "pinnacle",
-    "fixture_id": "id1201475477611220",
+    "fixture_id": "id1201475477735512",
     "tournament_id": 14754,
     "sport_id": 12,
-    "start_time": "2026-12-11T13:00:00.000Z",
+    "start_time": "2026-12-12T18:00:00.000Z",
     "has_odds": true,
     "status": "moneyline_found",
     "markets": [
       {
         "market_id": "121",
-        "bookmaker_market_id": "line/33/199116/1641974882/3834377669/0/moneyline",
+        "bookmaker_market_id": "line/33/199117/1642113896/3835342872/0/moneyline",
         "market_active": true,
         "outcomes": [
           {
             "outcome_id": "121",
             "bookmaker_outcome_id": "home",
-            "price": 1.184,
+            "price": 1.467,
             "active": true,
-            "limit": 4619,
+            "limit": 642,
             "name": null
           },
           {
             "outcome_id": "122",
             "bookmaker_outcome_id": "away",
-            "price": 5.3,
+            "price": 2.84,
             "active": true,
-            "limit": 850,
+            "limit": 300,
             "name": null
           }
         ]
       },
       {
         "market_id": "123",
-        "bookmaker_market_id": "line/33/199116/1641974882/3834377670/1/moneyline",
+        "bookmaker_market_id": "line/33/199117/1642113896/3835328640/1/moneyline",
         "market_active": true,
         "outcomes": [
           {
             "outcome_id": "123",
             "bookmaker_outcome_id": "home",
-            "price": 1.327,
+            "price": 1.625,
             "active": true,
-            "limit": 2599,
+            "limit": 360,
             "name": null
           },
           {
             "outcome_id": "124",
             "bookmaker_outcome_id": "away",
-            "price": 3.44,
+            "price": 2.34,
             "active": true,
-            "limit": 850,
+            "limit": 225,
             "name": null
           }
         ]
@@ -60,171 +60,55 @@
   {
     "source": "oddspapi_v4_github_actions",
     "bookmaker": "pinnacle",
-    "fixture_id": "id1201475477613622",
+    "fixture_id": "id1201475477735510",
     "tournament_id": 14754,
     "sport_id": 12,
-    "start_time": "2026-12-11T14:10:00.000Z",
+    "start_time": "2026-12-12T19:30:00.000Z",
     "has_odds": true,
     "status": "moneyline_found",
     "markets": [
       {
         "market_id": "121",
-        "bookmaker_market_id": "line/33/199116/1642023109/3834381295/0/moneyline",
+        "bookmaker_market_id": "line/33/199117/1642113897/3835343072/0/moneyline",
         "market_active": true,
         "outcomes": [
           {
             "outcome_id": "121",
             "bookmaker_outcome_id": "home",
-            "price": 2.17,
+            "price": 1.34,
             "active": true,
-            "limit": 900,
+            "limit": 882,
             "name": null
           },
           {
             "outcome_id": "122",
             "bookmaker_outcome_id": "away",
-            "price": 1.746,
+            "price": 3.47,
             "active": true,
-            "limit": 1206,
+            "limit": 300,
             "name": null
           }
         ]
       },
       {
         "market_id": "123",
-        "bookmaker_market_id": "line/33/199116/1642023109/3834381297/1/moneyline",
+        "bookmaker_market_id": "line/33/199117/1642113897/3835344757/1/moneyline",
         "market_active": true,
         "outcomes": [
           {
             "outcome_id": "123",
             "bookmaker_outcome_id": "home",
-            "price": 2.01,
+            "price": 1.473,
             "active": true,
-            "limit": 675,
+            "limit": 475,
             "name": null
           },
           {
             "outcome_id": "124",
             "bookmaker_outcome_id": "away",
-            "price": 1.833,
+            "price": 2.74,
             "active": true,
-            "limit": 810,
-            "name": null
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "source": "oddspapi_v4_github_actions",
-    "bookmaker": "pinnacle",
-    "fixture_id": "id1201475477611276",
-    "tournament_id": 14754,
-    "sport_id": 12,
-    "start_time": "2026-12-11T18:30:00.000Z",
-    "has_odds": true,
-    "status": "moneyline_found",
-    "markets": [
-      {
-        "market_id": "121",
-        "bookmaker_market_id": "line/33/199116/1641978865/3834374481/0/moneyline",
-        "market_active": true,
-        "outcomes": [
-          {
-            "outcome_id": "121",
-            "bookmaker_outcome_id": "home",
-            "price": 1.446,
-            "active": true,
-            "limit": 2017,
-            "name": null
-          },
-          {
-            "outcome_id": "122",
-            "bookmaker_outcome_id": "away",
-            "price": 2.92,
-            "active": true,
-            "limit": 900,
-            "name": null
-          }
-        ]
-      },
-      {
-        "market_id": "123",
-        "bookmaker_market_id": "line/33/199116/1641978865/3834374482/1/moneyline",
-        "market_active": true,
-        "outcomes": [
-          {
-            "outcome_id": "123",
-            "bookmaker_outcome_id": "home",
-            "price": 1.578,
-            "active": true,
-            "limit": 1167,
-            "name": null
-          },
-          {
-            "outcome_id": "124",
-            "bookmaker_outcome_id": "away",
-            "price": 2.44,
-            "active": true,
-            "limit": 675,
-            "name": null
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "source": "oddspapi_v4_github_actions",
-    "bookmaker": "pinnacle",
-    "fixture_id": "id1201475477611288",
-    "tournament_id": 14754,
-    "sport_id": 12,
-    "start_time": "2026-12-11T19:40:00.000Z",
-    "has_odds": true,
-    "status": "moneyline_found",
-    "markets": [
-      {
-        "market_id": "121",
-        "bookmaker_market_id": "line/33/199116/1641978863/3834366174/0/moneyline",
-        "market_active": true,
-        "outcomes": [
-          {
-            "outcome_id": "121",
-            "bookmaker_outcome_id": "home",
-            "price": 1.613,
-            "active": true,
-            "limit": 1468,
-            "name": null
-          },
-          {
-            "outcome_id": "122",
-            "bookmaker_outcome_id": "away",
-            "price": 2.42,
-            "active": true,
-            "limit": 900,
-            "name": null
-          }
-        ]
-      },
-      {
-        "market_id": "123",
-        "bookmaker_market_id": "line/33/199116/1641978863/3834359208/1/moneyline",
-        "market_active": true,
-        "outcomes": [
-          {
-            "outcome_id": "123",
-            "bookmaker_outcome_id": "home",
-            "price": 1.684,
-            "active": true,
-            "limit": 986,
-            "name": null
-          },
-          {
-            "outcome_id": "124",
-            "bookmaker_outcome_id": "away",
-            "price": 2.23,
-            "active": true,
-            "limit": 675,
+            "limit": 225,
             "name": null
           }
         ]
