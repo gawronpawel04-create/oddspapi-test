@@ -3,17 +3,19 @@
   "source": "oddspapi_v4_github_actions",
   "provider": "oddspapi_v4",
   "bookmaker": "pinnacle",
-  "generated_at": "2026-12-31T23:47:18.634Z",
-  "window_from": "2026-12-31T00:00:00.000Z",
-  "window_to": "2027-01-03T00:00:00.000Z",
+  "generated_at": "2027-01-01T23:55:14.757Z",
+  "window_from": "2027-01-01T00:00:00.000Z",
+  "window_to": "2027-01-04T00:00:00.000Z",
   "sports_ok": true,
   "tournaments_count": 8819,
-  "fixtures_count": 307,
-  "selected_tournaments_count": 1,
+  "fixtures_count": 355,
+  "selected_tournaments_count": 3,
   "selected_tournament_ids": [
-    "6491"
+    "6491",
+    "6497",
+    "2619"
   ],
-  "odds_fixtures_count": 11,
-  "normalized_moneyline_count": 11,
+  "odds_fixtures_count": 23,
+  "normalized_moneyline_count": 23,
   "errors": []
 }
